@@ -1,0 +1,22 @@
+#.gradle
+.gradle/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/cache files
+.navigation/
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+
+# Built variants main folders
+**/build/
+
+# Android Studio temporary files
+*.iml
+.idea/libraries/
+
+# OS Generated files
+.DS_Store
+Thumbs.db
